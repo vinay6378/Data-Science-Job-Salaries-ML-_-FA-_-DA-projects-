@@ -1,0 +1,9 @@
+@echo off
+echo Starting Data Science Job Salaries Dashboard...
+echo.
+echo Installing required packages...
+pip install -r requirements.txt
+echo.
+echo Starting Streamlit server...
+streamlit run streamlit_dashboard.py
+pause
